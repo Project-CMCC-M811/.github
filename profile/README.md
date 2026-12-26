@@ -26,4 +26,4 @@
 
 ## 参与者
 
-[寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)发起项目，负责路线决策、TWRP 适配与实机验证。OpenAI Codex 和 DeepSeek Flash 参与内核、设备适配和故障排查。感谢 AOSP、LineageOS、Linux、Qualcomm CAF 和 LG MSM8226 内核贡献者。
+[正在打電動的寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)发起项目，负责路线决策、TWRP 适配与实机验证。OpenAI Codex 和 DeepSeek Flash 参与内核、设备适配和故障排查。感谢 AOSP、LineageOS、Linux、Qualcomm CAF 和 LG MSM8226 内核贡献者。
