@@ -26,4 +26,4 @@ An independent build from the public source has yet to be verified. Include the 
 
 ## Contributors
 
-[HanChen (ZZDDDD_HanChen)](https://github.com/ZZDDDDHanChen) started the project, directed development, ported TWRP and tested the device. OpenAI Codex and DeepSeek Flash contributed to kernel and device integration and troubleshooting. Thanks to the contributors to AOSP, LineageOS, Linux, Qualcomm CAF and the LG MSM8226 kernel.
+[正在打電動的寒辰 (ZZDDDD_HanChen)](https://github.com/ZZDDDDHanChen) started the project, directed development, ported TWRP and tested the device. OpenAI Codex and DeepSeek Flash contributed to kernel and device integration and troubleshooting. Thanks to the contributors to AOSP, LineageOS, Linux, Qualcomm CAF and the LG MSM8226 kernel.
