@@ -20,9 +20,13 @@ Flashing can erase data, prevent boot or damage hardware. Recovery is uncertain.
 
 ## Source and feedback
 
-[Experimental source](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS) · [Build notes](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS/blob/main/BUILD.md) · [Report a source issue](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS/issues)
+[LineageOS 14.1 status and known issues](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/README.en.md) · [Build notes](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/BUILD.en.md) · [Report an issue](https://github.com/Project-CMCC-M811/LineageOS/issues)
 
-An independent build from the public source has yet to be verified. Include the hardware revision, source commit and symptoms in reports. Omit raw logs, device identifiers, personal details and firmware. This project is independent of the manufacturers and the LineageOS team. There is no guaranteed timeline for fixes.
+[Product](https://github.com/Project-CMCC-M811/LineageOS) · [Source manifests](https://github.com/Project-CMCC-M811/android_local_manifests) · [Device tree](https://github.com/Project-CMCC-M811/android_device_cmcc_m811) · [Kernel](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811) · [Vendor extraction tools](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811)
+
+The phone reached the home screen before the repository split. The current source set has not been built or tested on the device as a whole. No stock files or installable images are included.
+
+For reports, include the hardware revision, source commit and symptoms. Omit raw logs, device identifiers, personal details and firmware. This project is independent of the manufacturers and the LineageOS team. There is no guaranteed timeline for fixes.
 
 ## Contributors
 

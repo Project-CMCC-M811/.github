@@ -20,9 +20,13 @@
 
 ## 源码与反馈
 
-[实验源码](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS) · [构建说明](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS/blob/main/BUILD.md) · [报告源码问题](https://github.com/ZZDDDDHanChen/CMCC_M811-LineageOS/issues)
+[LineageOS 14.1 状态与已知问题](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/README.md) · [构建说明](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/BUILD.md) · [报告问题](https://github.com/Project-CMCC-M811/LineageOS/issues)
 
-公开源码尚未完成独立构建复现。反馈时请注明硬件版本、源码提交和现象，勿附原始日志、设备标识、个人信息或固件。项目与厂商及 LineageOS 官方无隶属关系，不承诺修复期限。
+[产品页](https://github.com/Project-CMCC-M811/LineageOS) · [固定版本清单](https://github.com/Project-CMCC-M811/android_local_manifests) · [机型配置](https://github.com/Project-CMCC-M811/android_device_cmcc_m811) · [内核源码](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811) · [原厂组件提取工具](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811)
+
+进入桌面的是仓库拆分前的系统。当前公开的源码组合尚未完成整套编译或实机验证。仓库不含原厂组件或可刷写的镜像。
+
+反馈时请注明硬件版本、源码提交和现象，勿附原始日志、设备标识、个人信息或固件。项目与厂商及 LineageOS 官方无隶属关系，不承诺修复期限。
 
 ## 参与者
 
