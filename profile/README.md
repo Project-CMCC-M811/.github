@@ -3,31 +3,51 @@
 
 # Project-CMCC-M811
 
-**UNOFFICIAL · Experimental · 仅源码，无可安装版本。请勿刷写。**
+CMCC M811 · LT7423 V1 · Qualcomm MSM8926
 
-一台中国移动 M811（LT7423 v1）完成首次设置并进入桌面。正常操作时，摄像头附近明显烫手。原因未明，实机测试已暂停。其他硬件批次未经验证。
+项目发起人　[正在打電動的寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)
 
-刷写可能导致数据丢失、无法启动或硬件损坏，恢复无法保证。通话和移动数据未经验证。请勿用于日常使用、紧急通信或保存重要数据。
+> **仅源码，请勿刷写。** 样机在正常使用时严重发热，实机测试已暂停。暂无安装包。
 
-## 版本与实测范围
+### 操作系统
 
-| 组件 | 版本 | 已知情况 |
-|---|---|---|
-| 系统 | LineageOS 14.1 · Android 7.1.2 | 触摸可用，熄屏背光可关闭。亮度固定，部分界面畸变，电源键偶发失效。 |
-| Recovery | TWRP 2.8.1.0 | 样机保留此版本，未验证完整还原。本项目未发布恢复镜像。 |
-| 内核 | Linux 3.4 | 随实验系统启动。温控与充电安全待验证，无独立发布包。 |
-| 工具 | 随源码提供的脚本 | 用于准备本地构建输入，无独立版本或刷机工具。 |
+| 系统 | 版本 | Android | 状态 | 资源 |
+|---|---|---|---|---|
+| [LineageOS](https://github.com/Project-CMCC-M811/LineageOS) | 14.1 | 7.1.2 | 实验阶段 | [实测记录](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/README.md) · [源码清单](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/sources.json) |
 
-## 源码与反馈
+### Recovery
 
-[LineageOS 14.1 状态与已知问题](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/README.md) · [构建说明](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/BUILD.md) · [报告问题](https://github.com/Project-CMCC-M811/LineageOS/issues)
+| 项目 | 版本 | 状态 | 资源 |
+|---|---|---|---|
+| TWRP | 2.8.1.0 | 样机已安装，完整恢复未验证 | 暂未发布 |
 
-[产品页](https://github.com/Project-CMCC-M811/LineageOS) · [固定版本清单](https://github.com/Project-CMCC-M811/android_local_manifests) · [机型配置](https://github.com/Project-CMCC-M811/android_device_cmcc_m811) · [内核源码](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811) · [原厂组件提取工具](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811)
+### 内核
 
-进入桌面的是仓库拆分前的系统。当前公开的源码组合尚未完成整套编译或实机验证。仓库不含原厂组件或可刷写的镜像。
+| 内核 | 架构 | 状态 | 资源 |
+|---|---|---|---|
+| Linux 3.4 | ARMv7-A | 实验阶段 | [源码](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811) · [配置](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811/blob/m811-3.4/arch/arm/configs/m811_experimental_defconfig) |
 
-反馈时请注明硬件版本、源码提交和现象，勿附原始日志、设备标识、个人信息或固件。项目与厂商及 LineageOS 官方无隶属关系，不承诺修复期限。
+### 源码
 
-## 参与者
+| 仓库 | 用途 |
+|---|---|
+| [android_device_cmcc_m811](https://github.com/Project-CMCC-M811/android_device_cmcc_m811) | 机型配置、分区与启动规则 |
+| [android_kernel_cmcc_m811](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811) | Linux 内核与硬件驱动 |
+| [android_vendor_cmcc_m811](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811) | 原厂组件提取工具与图形配置 |
+| [android_local_manifests](https://github.com/Project-CMCC-M811/android_local_manifests) | 固定源码版本与主机工具清单 |
 
-[正在打電動的寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)发起项目，负责路线决策、TWRP 适配与实机验证。OpenAI Codex 和 DeepSeek Flash 参与内核、设备适配和故障排查。感谢 AOSP、LineageOS、Linux、Qualcomm CAF 和 LG MSM8226 内核贡献者。
+### 文档
+
+- [开发状态与已知问题](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/README.md)
+- [构建说明与文件系统故障记录](https://github.com/Project-CMCC-M811/LineageOS/blob/main/versions/14.1/BUILD.md)
+- [准备主机工具](https://github.com/Project-CMCC-M811/android_local_manifests/blob/main/README.md) · [提取原厂组件](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811/blob/cm-14.1/README.md)
+
+### 项目
+
+- **反馈**　[系统](https://github.com/Project-CMCC-M811/LineageOS/issues) · [机型](https://github.com/Project-CMCC-M811/android_device_cmcc_m811/issues) · [内核](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811/issues) · [提取工具](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811/issues) · [清单](https://github.com/Project-CMCC-M811/android_local_manifests/issues)
+- **参与者**　寒辰负责 TWRP 适配、实测与部分决策。OpenAI Codex 和 DeepSeek Flash 参与系统与内核适配、故障排查。
+- **许可**　[内核](https://github.com/Project-CMCC-M811/android_kernel_cmcc_m811/blob/m811-3.4/COPYING) · [机型配置](https://github.com/Project-CMCC-M811/android_device_cmcc_m811/blob/cm-14.1/LICENSE) · [提取工具](https://github.com/Project-CMCC-M811/android_vendor_cmcc_m811/blob/cm-14.1/LICENSE) · [清单工具](https://github.com/Project-CMCC-M811/android_local_manifests/blob/main/LICENSE)
+
+非官方研究项目，仅在一台样机上测试过拆仓前的版本。当前源码组合尚未完整编译或实测。刷写可能造成数据丢失、无法启动或硬件损坏。请勿用于日常通信、紧急呼叫或保存重要数据。
+
+反馈前请移除个人信息和设备标识，勿上传原始日志或固件。项目不承诺回复、修复时限或持续维护。
